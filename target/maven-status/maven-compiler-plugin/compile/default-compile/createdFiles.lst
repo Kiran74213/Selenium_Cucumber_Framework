@@ -1,0 +1,8 @@
+kiran\pageObjects\ProductCatalouge.class
+kiran\resources\ExtentReportrNG.class
+kiran\pageObjects\CartPage.class
+kiran\pageObjects\LandingPage.class
+kiran\pageObjects\CheckOutPage.class
+kiran\pageObjects\OrderPage.class
+kiran\AbstractComponent\AbstractComponent.class
+kiran\pageObjects\ConfirmationPage.class
